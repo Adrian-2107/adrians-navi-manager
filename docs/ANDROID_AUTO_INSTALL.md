@@ -17,9 +17,7 @@ Eine gewöhnliche APK-Installation ersetzt diesen Ablauf nicht.
 4. UnknownAuto den Shizuku-Zugriff und die erforderliche Installationsfreigabe erteilen.
 5. Die Ziel-APK in UnknownAuto auswählen und Paket sowie Version prüfen.
 6. Installieren antippen und den Android-Installationsdialog bestätigen.
-7. Im geparkten Auto prüfen, ob die App erscheint, sich öffnet und Ziele übergibt.
+7. Im geparkten Auto prüfen, ob die App erscheint, sich öffnet und Ziele übergibt. Je nach Gerät ist es erforderlich, die App manuell im Android Auto Launcher hinzuzufügen. Dafür müssen in den Android Auto Einstellungen am Gerät unbekannte Quellen zugelassen werden.
 
-Nach einem Handy-Neustart muss Shizuku für eine spätere Installation ggf. erneut gestartet werden.
-Die genauen Einrichtungsschritte und unterstützten Versionen richten sich nach der
-aktuellen UnknownAuto-Anleitung. Es ist keine automatische Änderung von Sicherheitsoptionen nötig.
+
 
