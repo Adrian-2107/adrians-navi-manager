@@ -21,55 +21,33 @@ Diese Portfolio-Version enthält neutrale Beispielziele und Symbole.
 - Gemeinsame Datenquelle und Aktualisierung während aktiver Verbindung.
 - Standardnavigation über CarContext.ACTION_NAVIGATE; Koordinaten werden als geo:lat,lon
   übergeben, reine Adressen als Textsuche. Die Navigations-App wählt Android Auto.
-- Separater Installationshelfer für den Laptop-Weg; am Handy alternativ Installation über UnknownAuto.
+- Installation und Updates direkt am Handy über UnknownAuto.
 
+## Installation direkt am Handy
 
-## Installation für Android Auto
+**Für die Nutzung in Android Auto die APK mit
+[UnknownAuto von GitMag](https://github.com/GitMag/UnknownAuto/) installieren.**
+Einfaches Öffnen der APK ersetzt diesen besonderen Installationsweg nicht.
 
-**Die APK muss für die Nutzung in Android Auto über einen der folgenden speziellen
-Installationswege installiert werden.** Einfaches Öffnen der APK oder Android Studio Run
-ist dafür nicht der hier vorgesehene Weg. Der Helfer wird nur zur Installation und für Updates benötigt.
+1. Die App-APK auf dem Handy bereitstellen.
+2. UnknownAuto installieren und Shizuku nach dessen Anleitung einrichten und starten.
+3. Die APK in UnknownAuto auswählen und die Android-Installation bestätigen.
 
-**Mit Laptop:** Beide Module bauen, Handy per USB verbinden und das beiliegende Skript starten:
-```powershell
-.\scripts\Install-AndroidAuto.ps1 -Serial '<GERAETESERIENNUMMER>' -ApkPath '.\app\build\outputs\apk\debug\app-debug.apk' -ExpectedPackage de.meinpanel.arena
-```
-Windows, Android SDK und Android 15+ erforderlich. Dialoge am Handy bestätigen.
-[Anleitung zum Laptop-Weg](docs/ANDROID_AUTO_INSTALL.md#mit-laptop).
+Der Weg ohne Laptop setzt Android 11+ voraus. Auch Updates über UnknownAuto installieren;
+für den normalen App-Start wird es nicht benötigt. Die tatsächliche Auto-Anzeige bleibt
+vom Gerät und Host abhängig. [Ausführliche Anleitung](docs/ANDROID_AUTO_INSTALL.md)
 
-**Direkt am Handy:** Die APK auf dem Handy bereitstellen und mit
-[UnknownAuto von GitMag](https://github.com/GitMag/UnknownAuto/) installieren.
-Dafür Shizuku nach dessen Anleitung einrichten und starten, die APK in UnknownAuto auswählen
-und die Systeminstallation bestätigen. Der Weg ohne Laptop setzt Android 11+ voraus.
-[Anleitung zum Handy-Weg](docs/ANDROID_AUTO_INSTALL.md#direkt-am-handy-mit-unknownauto).
-
-Auch Updates über einen dieser Wege installieren. Die tatsächliche Anzeige und Funktion
-in Android Auto hängen weiterhin vom Gerät und Host ab; die besondere Installation ist keine Zertifizierung.
+Ein APK-Download ist derzeit noch nicht als GitHub-Release veröffentlicht.
 
 ## Selbst bauen
 
 JDK 21, Android SDK Platform 35 und Android Studio; SDK-Pfad lokal konfigurieren:
 ```powershell
-.\gradlew.bat :app:assembleDebug :aa-install-helper:assembleDebug
+.\gradlew.bat :app:assembleDebug
 ```
-APK: `app/build/outputs/apk/debug/app-debug.apk`. App ab Android 10; die Installationswege
-haben die oben genannten zusätzlichen Versionsanforderungen. Eine fertige APK auf dem Handy
-erspart den lokalen Build. Derzeit enthält dieses Repository Quellcode, keinen APK-Download.
+APK: `app/build/outputs/apk/debug/app-debug.apk`.
 
-## Technik, Teststand und Grenzen
+---
 
-Kotlin, Jetpack Compose/Material 3, ViewModel, Coroutines/StateFlow und Car App Library.
-Handy und Auto nutzen denselben lokalen Zielspeicher; kein Backend und kein Maps-API-Schlüssel.
-
-Beide Debug-Module dieser Kopie bauen erfolgreich. Frühere lokale Parser-/Speichertests
-und Handy-Sichtprüfungen sind dokumentiert; eine vollständige Prüfung des aktuellen Stands
-im echten Auto steht aus. [Prüfstand](docs/PUBLICATION_CHECK.md)
-
-Maps-Links werden nicht universell erkannt: Kurzlinks benötigen Netzwerk, manche Formate
-müssen manuell ergänzt werden. Ein übernommener Punkt bestätigt keine korrekte Zufahrt.
-Handy-Navigationstests ersetzen keinen Auto-Test. Der Host bestimmt Layout und Navigations-App.
-Der vorhandene Entwicklungs-Hostvalidator ist vor einer produktiven Veröffentlichung zu prüfen.
-
-Screenshots mit neutralen Daten fehlen noch. KI wurde bei Entwicklung und Dokumentation eingesetzt.
-Lizenzwahl für eigenen Code und Symbolherkunft sind noch offen; vorhandene MIT-Hinweise bleiben erhalten.
-[Herkunft und Lizenzen](docs/LICENSING.md)
+KI wurde bei Entwicklung und Dokumentation eingesetzt.
+[Herkunft und Lizenzen](docs/LICENSING.md) · [Dokumentierter Prüfstand](docs/PUBLICATION_CHECK.md)
