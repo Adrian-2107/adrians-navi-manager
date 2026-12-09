@@ -8,7 +8,9 @@ Standardnavigation bleibt CarContext.ACTION_NAVIGATE. Handy-Test beweist keine A
 Dateien über Android-Studio-MCP lesen/ändern, wenn verfügbar.
 Build: JDK 21, ./gradlew :app:assembleDebug :aa-install-helper:assembleDebug.
 Keine Installation und keine automatisierten Geräte-/DHU-Tests ohne ausdrücklichen Auftrag.
-Falls eine Installation beauftragt wird, ausschließlich scripts/Install-AndroidAuto.ps1
-mit expliziten Serial, ApkPath und ExpectedPackage verwenden; siehe docs/ANDROID_AUTO_INSTALL.md.
+Falls eine PC-Installation beauftragt wird, ausschließlich scripts/Install-AndroidAuto.ps1
+mit expliziten Serial, ApkPath und ExpectedPackage verwenden.
+Alternativ ist die manuelle Handy-Installation über UnknownAuto dokumentiert;
+sie ersetzt keinen Nachweis der tatsächlichen Auto-Funktion. Siehe docs/ANDROID_AUTO_INSTALL.md.
 Keine Deinstallation/Datenlöschung. Lizenzhinweise in docs/LICENSING.md beachten.
 Keinen Remote setzen und nichts hochladen ohne ausdrücklichen Auftrag.
