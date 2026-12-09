@@ -51,5 +51,4 @@ APK: `app/build/outputs/apk/debug/app-debug.apk`.
 
 ---
 
-KI wurde bei Entwicklung und Dokumentation eingesetzt.
-[Herkunft und Lizenzen](docs/LICENSING.md) · [Dokumentierter Prüfstand](docs/PUBLICATION_CHECK.md)
+
