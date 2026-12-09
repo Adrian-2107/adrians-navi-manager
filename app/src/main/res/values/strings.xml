@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Adrians Navi Manager</string>
+    <string name="panel_heading">Adrian</string>
+    <string name="car_action_navigate">Navigation starten</string>
+    <string name="car_toast_no_nav_app">Keine Navigations-App auf Android Auto gefunden.</string>
+    <string name="car_toast_nav_error">Navigation konnte nicht gestartet werden.</string>
+</resources>

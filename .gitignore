@@ -1,0 +1,45 @@
+# Build and local environment
+.gradle/
+.kotlin/
+**/build/
+.idea/
+.codex/
+.agents/
+.vscode/
+*.iml
+local.properties
+local.*.properties
+.DS_Store
+Thumbs.db
+# Signing material and private configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+# Private project history, evidence and user media
+backups/
+artifacts/
+logs/
+captures/
+screenshots-private/
+PROJECT_STATUS.md
+MAPS_DIAGNOSIS.md
+NAVIGATION_RESEARCH.md
+*.log
+*.hprof
+*.apk
+*.aab
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+# Do not exclude gradle/wrapper/gradle-wrapper.jar or wrapper scripts.
