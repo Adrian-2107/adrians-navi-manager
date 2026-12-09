@@ -10,8 +10,8 @@ Eine gewöhnliche APK-Installation ersetzt diesen Ablauf nicht.
 - Android 11+ für die Shizuku-Einrichtung ohne Laptop über drahtloses Debugging und WLAN.
 
 ## Schritte
-1. Die App-APK auf das Handy herunterladen oder übertragen.
-   Derzeit ist noch kein APK-Download als GitHub-Release veröffentlicht.
+1. [Die App-APK herunterladen](https://github.com/Adrian-2107/adrians-navi-manager/releases/download/v1.0.0-preview/Adrians-Navi-Manager-1.0-debug.apk)
+   (Version 1.0, Debug-Testversion mit neutralen Beispielzielen).
 2. UnknownAuto aus dessen offiziellen GitHub-Releases installieren.
 3. Shizuku nach der UnknownAuto-Anleitung einrichten und starten.
 4. UnknownAuto den Shizuku-Zugriff und die erforderliche Installationsfreigabe erteilen.

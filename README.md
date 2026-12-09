@@ -37,7 +37,9 @@ Der Weg ohne Laptop setzt Android 11+ voraus. Auch Updates über UnknownAuto ins
 für den normalen App-Start wird es nicht benötigt. Die tatsächliche Auto-Anzeige bleibt
 vom Gerät und Host abhängig. [Ausführliche Anleitung](docs/ANDROID_AUTO_INSTALL.md)
 
-Ein APK-Download ist derzeit noch nicht als GitHub-Release veröffentlicht.
+**[APK herunterladen – Version 1.0 (Testversion)](https://github.com/Adrian-2107/adrians-navi-manager/releases/download/v1.0.0-preview/Adrians-Navi-Manager-1.0-debug.apk)**
+
+Debug-APK mit neutralen Beispielzielen, etwa 26,6 MB. Anschließend über UnknownAuto installieren.
 
 ## Selbst bauen
 
