@@ -23,18 +23,3 @@ Nach einem Handy-Neustart muss Shizuku für eine spätere Installation ggf. erne
 Die genauen Einrichtungsschritte und unterstützten Versionen richten sich nach der
 aktuellen UnknownAuto-Anleitung. Es ist keine automatische Änderung von Sicherheitsoptionen nötig.
 
-## Updates
-Auch Updates mit UnknownAuto installieren. Für den normalen App-Start wird es nicht benötigt.
-Updates brauchen eine passende Signatur und zulässige Version. Bei einem Konflikt nicht
-einfach deinstallieren, da dabei gespeicherte Ziele verloren gehen können.
-Diese Veröffentlichungskopie enthält keinen privaten Signaturschlüssel.
-
-## Einordnung und Herkunft
-In der privaten Entwicklung berichtete der Nutzer von einem funktionierenden UnknownAuto-Weg.
-Diese bereinigte Kopie wurde gebaut, aber nicht erneut mit UnknownAuto oder im Auto geprüft.
-Installationsmetadaten garantieren keine Android-Auto-Zertifizierung oder Funktion auf jedem Host.
-
-UnknownAuto stammt von GitMag und steht unter MIT-Lizenz.
-Vorhandene Hinweise zum im Quellcode enthaltenen Entwicklerhelfer bleiben unverändert unter
-[third_party/UnknownAuto-LICENSE.txt](../third_party/UnknownAuto-LICENSE.txt) erhalten;
-für den hier beschriebenen Handy-Weg wird dieser eigene Helfer nicht benötigt.

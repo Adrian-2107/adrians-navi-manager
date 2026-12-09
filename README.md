@@ -2,7 +2,6 @@
 
 Navigationsziele am Handy verwalten und im Auto mit einem Tipp auf eine Bildkachel aufrufen.
 Native Android-App mit Android-Auto-Anbindung, lokaler Speicherung und Google-Maps-Import.
-Diese Portfolio-Version enthält neutrale Beispielziele und Symbole.
 
 ## Funktionen
 - Lokale Zielverwaltung: anlegen, bearbeiten, bestätigt löschen, dauerhaft speichern.
@@ -27,7 +26,7 @@ Diese Portfolio-Version enthält neutrale Beispielziele und Symbole.
 
 **Für die Nutzung in Android Auto die APK mit
 [UnknownAuto von GitMag](https://github.com/GitMag/UnknownAuto/) installieren.**
-Einfaches Öffnen der APK ersetzt diesen besonderen Installationsweg nicht.
+Einfaches Öffnen der APK ersetzt diesen besonderen Installationsweg nicht. Nach der fertigen Installation mit UnknownAuto ist UnknownAuto nicht mehr erforderlich.
 
 1. Die App-APK auf dem Handy bereitstellen.
 2. UnknownAuto installieren und Shizuku nach dessen Anleitung einrichten und starten.
@@ -41,15 +40,6 @@ vom Gerät und Host abhängig. [Ausführliche Anleitung](docs/ANDROID_AUTO_INSTA
 
 Debug-APK mit neutralen Beispielzielen, etwa 26,6 MB. Anschließend über UnknownAuto installieren.
 
-## Selbst bauen
-
-JDK 21, Android SDK Platform 35 und Android Studio; SDK-Pfad lokal konfigurieren:
-```powershell
-.\gradlew.bat :app:assembleDebug
-```
-APK: `app/build/outputs/apk/debug/app-debug.apk`.
 
 ---
 
-KI wurde bei Entwicklung und Dokumentation eingesetzt.
-[Herkunft und Lizenzen](docs/LICENSING.md) · [Dokumentierter Prüfstand](docs/PUBLICATION_CHECK.md)
